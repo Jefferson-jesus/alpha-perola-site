@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://alphaperola.com/sitemap.xml
+
+# Disallow admin areas (if any in future)
+Disallow: /admin/
+Disallow: /private/
+
+# Allow important pages
+Allow: /
+Allow: /#sobre
+Allow: /#servicos
+Allow: /#galeria
+Allow: /#depoimentos
+Allow: /#contato
+Allow: /#blog
+
